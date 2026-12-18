@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Presenting my poster at Digital Biomarkers in Clinical Trials Summit at Basel!
+title: Presenting my poster at Digital Biomarkers in Clinical Trials Summit at Basel
 permalink: /news/summit/
 date: 2026-06-23 16:11:00-0400
 inline: false
