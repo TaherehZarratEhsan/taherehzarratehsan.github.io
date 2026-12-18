@@ -68,8 +68,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/publication_ft/";
-            },},{id: "news-presenting-my-poster-at-digital-biomarkers-in-clinical-trials-summit",
-          title: 'Presenting my poster at Digital Biomarkers in Clinical Trials Summit',
+            },},{id: "news-presenting-my-poster-at-digital-biomarkers-in-clinical-trials-summit-at-basel",
+          title: 'Presenting my poster at Digital Biomarkers in Clinical Trials Summit at Basel',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/summit/";
