@@ -23,9 +23,6 @@ I am deeply grateful to my supervisors for their continuous guidance and support
 
 This experience left me even more motivated to continue working on digital biomarkers and AI-based tools that may help improve how we monitor disease progression and treatment response in Parkinson’s disease.
 
-
 <p style="text-align:center;">
   <img src="/assets/img/summit.jpeg" alt="Presenting my poster at the Digital Biomarkers in Clinical Trials Summit" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
 </p>
-
-
