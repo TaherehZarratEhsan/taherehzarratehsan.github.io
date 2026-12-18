@@ -17,5 +17,3 @@ Deep gratitude to my supervisors Bas Bloem, Luc Evers, Michael Tangermann, Yağm
   <img src="/assets/img/award.jpg" alt="Award photo 1" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
   <img src="/assets/img/award_.jpg" alt="Award photo 2" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
 </p>
-
-
