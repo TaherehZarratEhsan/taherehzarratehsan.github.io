@@ -15,9 +15,6 @@ This work brings together artificial intelligence, healthcare, and meaningful re
 
 Special thanks to my supervisors and all co-authors Luc Evers Michael Tangermann Bas Bloem Yağmur Güçlütürk, PhD Sooyoon Shin King Chung Ho, Ph.D for their guidance, support, and collaboration throughout this journey.
 
-
 <p style="text-align:center;">
-  <img src="/assets/img/fig1.png alt="FT publication" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
+  <img src="/assets/img/fig1.png" alt="FT publication" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
 </p>
-
-
