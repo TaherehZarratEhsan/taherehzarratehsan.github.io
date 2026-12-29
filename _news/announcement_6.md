@@ -2,7 +2,7 @@
 layout: post
 title: Presenting our work at the MDS Congress in Seoul! 
 permalink: /news/summit/
-date: 2026-06-23 16:11:00-0400
+date: 2026-10-09 16:11:00-0400
 inline: false
 related_posts: false
 ---
@@ -15,5 +15,5 @@ It was truly inspiring and broadened my knowledge and perspective on the future 
 I was also happy to present our research on 𝗩𝗶𝗱𝗲𝗼-𝗯𝗮𝘀𝗲𝗱 𝗱𝗶𝗴𝗶𝘁𝗮𝗹 𝗺𝗲𝗮𝘀𝘂𝗿𝗲𝘀 𝗳𝗼𝗿 𝗺𝗼𝗻𝗶𝘁𝗼𝗿𝗶𝗻𝗴 𝗯𝗿𝗮𝗱𝘆𝗸𝗶𝗻𝗲𝘀𝗶𝗮 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝘀𝗶𝗼𝗻 𝗶𝗻 𝗣𝗮𝗿𝗸𝗶𝗻𝘀𝗼𝗻’𝘀 𝗱𝗶𝘀𝗲𝗮𝘀𝗲 and exchange ideas and perspectives with fellow researchers in the field.
 
 <p style="text-align:center;">
-  <img src="/assets/img/summit.jpeg" alt="Presenting my poster at the Digital Biomarkers in Clinical Trials Summit" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
+  <img src="/assets/img/MDS-Seoul.jpg" alt="Presenting my poster at the Digital Biomarkers in Clinical Trials Summit" style="max-width:520px; width:100%; height:auto; margin:0.5rem;" />
 </p>
