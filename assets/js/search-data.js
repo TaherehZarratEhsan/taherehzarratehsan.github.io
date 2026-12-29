@@ -73,6 +73,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/summit/";
+            },},{id: "news-presenting-our-work-at-the-mds-congress-in-seoul",
+          title: 'Presenting our work at the MDS Congress in Seoul!',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/summit/";
             },},{id: "projects-broiler-net",
           title: 'Broiler-Net',
           description: "AI-Based Monitoring of Poultry Behavior",
